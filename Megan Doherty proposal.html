@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Megan Doherty proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#023020;--green:#3A6659;--sage:#91ABA0;--mint:#D2E6DB;--stone:#EBE8E3;--gold:#BF9D31;--card:#fff;--line:rgba(2,48,32,.14);--serif:"Merriweather",Georgia,serif;--sans:"Raleway","Helvetica Neue",Arial,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+html{background:var(--stone)}
+body{margin:0;background:var(--stone);color:var(--forest);font-family:var(--sans);font-size:18px;line-height:1.6}
+h1,h2,h3{margin:0;text-wrap:balance}
+h1,h2{font-family:var(--serif)}
+p{margin:0}
+.wrap{max-width:900px;margin:0 auto;padding:0 24px}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+header{background:var(--forest);color:var(--stone);padding:56px 0 48px}
+header h1{font-size:clamp(32px,5vw,48px);line-height:1.15;margin:14px 0 14px}
+header p.lede{font-size:20px;color:var(--mint);max-width:40ch}
+header .meta{margin-top:24px;padding-top:16px;border-top:1px solid var(--gold);font-size:14px;color:var(--sage);font-weight:500}
+main{padding:40px 0 64px}
+.choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.opt{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:30px 28px;box-shadow:0 12px 30px rgba(2,48,32,.06);display:flex;flex-direction:column;gap:14px}
+.opt.two{border:2px solid var(--green)}
+.num{width:44px;height:44px;border-radius:50%;background:var(--forest);color:var(--stone);font-family:var(--serif);font-weight:700;font-size:22px;display:flex;align-items:center;justify-content:center}
+.opt h2{font-size:26px;line-height:1.2}
+.amt{font-family:var(--serif);font-weight:700;font-size:40px;line-height:1.1}
+.amt small{display:block;font-family:var(--sans);font-size:16px;font-weight:500;color:var(--green);margin-top:6px}
+.what{color:var(--green);font-size:18px}
+.yes,.no{display:grid;gap:8px;margin:0;padding:0;list-style:none;font-size:17px}
+.yes li::before{content:"✓";font-weight:700;color:var(--green);margin-right:10px}
+.no li::before{content:"–";font-weight:700;color:var(--sage);margin-right:12px}
+.no li{color:var(--green)}
+.callout{margin-top:28px;background:var(--mint);border-radius:16px;padding:24px 26px;border-left:4px solid var(--gold)}
+.callout h3{font-family:var(--serif);font-size:19px;margin-bottom:6px}
+.next{margin-top:28px;background:var(--forest);color:var(--stone);border-radius:20px;padding:32px 28px;text-align:center}
+.next h2{font-size:28px;margin-bottom:10px}
+.next p{color:var(--mint)}
+.next .reply{display:inline-block;margin-top:16px;padding:12px 24px;border-radius:999px;background:var(--gold);color:var(--forest);font-weight:700;font-size:18px}
+details{margin-top:28px;background:var(--card);border:1px solid var(--line);border-radius:16px}
+summary{cursor:pointer;padding:20px 24px;font-weight:700;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--serif);font-size:24px;color:var(--green);line-height:1}
+details[open] summary::after{content:"–"}
+summary:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.more{padding:0 24px 24px;display:grid;gap:22px}
+.plat{border-top:1px solid var(--line);padding-top:18px}
+.plat h3{font-family:var(--serif);font-size:21px}
+.plat .pr{color:var(--green);font-weight:600;margin:2px 0 8px}
+.plat ul{margin:0;padding-left:20px;color:var(--green)}
+.plat p.rec{margin-top:8px;font-weight:600}
+
+.tablewrap{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow-x:auto}
+table{border-collapse:separate;border-spacing:0;width:100%;min-width:820px;font-size:15px}
+thead th{background:var(--forest);color:var(--stone);text-align:left;font-weight:700;padding:12px;position:sticky;top:0}
+thead th:first-child{border-top-left-radius:13px;min-width:150px}
+thead th:last-child{border-top-right-radius:13px}
+tbody th{text-align:left;font-weight:600;padding:12px;border-top:1px solid var(--line);background:var(--card);min-width:150px}
+tbody td{padding:12px;border-top:1px solid var(--line);vertical-align:top}
+tbody tr:nth-child(even) th,tbody tr:nth-child(even) td{background:#F7F5F1}
+.st{display:flex;align-items:center;gap:8px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;font-weight:700}
+.dot{width:14px;height:14px;border-radius:50%;flex:none;border:2px solid var(--forest);display:inline-block}
+.d-y{background:var(--forest)}.d-p{background:linear-gradient(90deg,var(--forest) 50%,transparent 50%)}.d-n{background:transparent;border-color:var(--sage)}.d-c{background:var(--mint);border:2px dashed var(--green)}
+.note{display:block;margin-top:3px;color:var(--green);font-size:14px;line-height:1.45}
+.cbh{background:var(--green)!important}
+tbody td.cb{background:#E4EFE8!important}
+.price{font-family:var(--serif);font-weight:700;font-size:20px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:14px;color:var(--green)}
+.legend span{display:flex;align-items:center;gap:8px}
+footer{padding:0 0 40px;font-size:14px;color:var(--green)}
+details.big{background:var(--forest);border:3px solid var(--gold);margin-top:36px}
+details.big summary{color:#fff;font-size:22px;padding:26px 28px}
+details.big summary::after{color:var(--gold);font-size:30px}
+details.big .more{background:var(--card);border-radius:0 0 13px 13px}
+.buy{display:block;margin-top:auto;padding:15px 24px;border-radius:999px;background:var(--forest);color:var(--stone);font-weight:700;font-size:18px;text-align:center;text-decoration:none;min-height:44px}
+.opt.two .buy{background:var(--gold);color:var(--forest)}
+.buy:hover{opacity:.9}
+.after{margin-top:36px}
+.after h2{font-size:26px;margin-bottom:16px}
+.after ol{list-style:none;padding:0;margin:0;display:grid;gap:12px;counter-reset:s}
+.after li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 20px 16px 68px;position:relative}
+.after li::before{content:counter(s);position:absolute;left:18px;top:14px;width:36px;height:36px;border-radius:50%;background:var(--forest);color:var(--stone);font-family:var(--serif);font-weight:700;display:flex;align-items:center;justify-content:center}
+.after li strong{display:block;font-size:19px}
+.try{margin-top:36px;background:var(--card);border:2px solid var(--green);border-radius:20px;padding:26px 28px}
+.try h2{font-size:26px;margin-bottom:10px}
+.try p{margin:8px 0}
+.try a.l{color:var(--forest);font-weight:700;overflow-wrap:anywhere}
+.try .btn{display:inline-block;margin:6px 0 4px;padding:14px 28px;border-radius:999px;background:var(--forest);color:var(--stone);font-weight:700;font-size:18px;text-decoration:none;min-height:44px}
+.try ul{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:8px}
+.try ul a{display:block;padding:12px 16px;border:1px solid var(--line);border-radius:12px;color:var(--forest);font-weight:700;text-decoration:none}
+.try ul a small{display:block;font-weight:500;color:var(--green);font-size:14px;overflow-wrap:anywhere}
+.rec{background:var(--mint);border-left:4px solid var(--gold);border-radius:12px;padding:12px 16px;font-size:17px;margin:0}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:20px}
+.tabs button{font:inherit;font-weight:700;font-size:19px;padding:16px 12px;min-height:56px;border-radius:16px;border:2px solid var(--forest);background:var(--card);color:var(--forest);cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--forest);color:var(--stone);box-shadow:0 4px 0 var(--gold)}
+.tabs button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+[role=tabpanel][hidden]{display:none}
+@media(max-width:480px){.tabs button{font-size:17px}}
+.callout ul{margin:8px 0 0;padding-left:22px}.callout li{margin:6px 0}
+.thanks{margin:0 0 28px;font-size:19px}
+.thanks p{margin:0 0 12px}
+.rec-link{display:inline-block;padding:12px 24px;border-radius:999px;border:2px solid var(--forest);color:var(--forest);font-weight:700;text-decoration:none;min-height:44px}
+.rec-link:hover{background:var(--forest);color:var(--stone)}
+.thanks .center{text-align:center;margin:20px 0 0}
+
+.thanks{margin-bottom:44px}
+.buy,.opt.two .buy,.rec-link,.try .btn,.tabs button{border-radius:0;background:var(--gold);color:var(--forest);border:2px solid var(--gold);box-shadow:none}
+.buy:hover,.opt.two .buy:hover,.rec-link:hover,.try .btn:hover,.tabs button:hover,.buy:focus-visible,.rec-link:focus-visible,.try .btn:focus-visible{background:var(--forest);color:var(--gold);border-color:var(--forest);opacity:1}
+.tabs button[aria-selected="true"]{background:var(--forest);color:var(--gold);border-color:var(--forest);box-shadow:none}
+.tabs button[aria-selected="true"]:hover{background:var(--gold);color:var(--forest);border-color:var(--gold)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="eyebrow">Proposal for Megan Doherty</p>
+    <h1>Your booking and payments plan.</h1>
+    <p class="lede">Tap a tab below to see each option.</p>
+    <p class="meta">Jacqui Money · 4 November 2026 · Valid for 14 days</p>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+
+  <section class="thanks" aria-label="A note from Jacqui">
+    <p>It was such a pleasure meeting and chatting with you about your new coaching business. I am genuinely excited for your next chapter.</p>
+    <p>Thank you for giving me the opportunity to work with you. On this page there are two recommended options. I have tried to give you as much information as possible so that you can make an informed decision that is right for you and your business. Take your time and ask me anything.</p>
+    <p>Below is the link to our call recording just in case you need to watch it again.</p>
+    <p class="center"><a class="rec-link" href="https://fathom.video/calls/884709475">Watch our call recording</a></p>
+  </section>
+
+  <div class="tabs" role="tablist" aria-label="Choose an option">
+    <button type="button" role="tab" id="tab1" aria-controls="panel1" aria-selected="true">Platform setup</button>
+    <button type="button" role="tab" id="tab2" aria-controls="panel2" aria-selected="false" tabindex="-1">Custom build</button>
+  </div>
+  <div role="tabpanel" id="panel1" aria-labelledby="tab1">
+    <section class="opt" aria-labelledby="o1">
+      <div class="num" aria-hidden="true">1</div>
+      <h2 id="o1">Platform setup</h2>
+      <p class="amt">$2,000<small>one payment, done in one day</small></p>
+      <p class="what">I set up a ready-made scheduler for you and show you how to use it.</p>
+      <ul class="yes">
+        <li>Three booking pages and your reminders</li>
+        <li>Agree, pay and book in as few steps as the platform allows</li>
+        <li>Embed code for your website</li>
+        <li>A short video so you can change things yourself</li>
+        <li>Fathom set up, so your coaching calls can be recorded and reused later (clients are told and agree first)</li>
+      </ul>
+      <ul class="no">
+        <li>Clients book each session themselves</li>
+      </ul>
+      <p class="rec"><strong>My recommendation for option 1:</strong> Acuity</p>
+      <a class="buy" href="https://virtualduo.thrivecart.com/scalable-systems-experience/">Choose option 1</a>
+    </section>
+  </div>
+  <div role="tabpanel" id="panel2" aria-labelledby="tab2" hidden>
+    <section class="opt two" aria-labelledby="o2">
+      <div class="num" aria-hidden="true">2</div>
+      <h2 id="o2">Custom build</h2>
+      <p class="amt">$5,500<small>2 automatic payments of $2,750, a month apart · optional care plan $250 a month, starts after your 30 days of support</small></p>
+      <p class="what">Your own booking and payments system, built around how you work.</p>
+      <ul class="yes">
+        <li><strong>The same weekly slot is booked for them automatically</strong></li>
+        <li><strong>You own it:</strong> I build it, then move it into your own Zite account</li>
+        <li>Sign, pay and choose sessions in one step</li>
+        <li><strong>Cancel any time:</strong> they keep the sessions they have paid for until the month ends, and nothing after that is booked</li>
+        <li>Your own dashboard to change packages, prices and reminders</li>
+        <li>Group sessions and a client notes system</li>
+        <li>Fathom set up, so your coaching calls can be recorded and reused later (clients are told and agree first)</li>
+        <li>Testing with you before anyone pays</li>
+      </ul>
+      <ul class="no">
+        <li>Takes longer to launch</li>
+        <li>Cards only, no PayPal</li>
+      </ul>
+      <a class="buy" href="https://jacquimoney.com/build-week">Choose option 2</a>
+    </section>
+
+  <section class="try" aria-labelledby="tr">
+    <h2 id="tr">See the custom build for yourself</h2>
+    <p><strong>This is an example, not the final product.</strong> It uses made-up clients so you can click around. With the custom build, I build exactly to your specifications.</p>
+    <p><a class="btn" href="https://s1er1wmqlb.zite.so/admin">Coach Hub</a><br>Sign in with <strong>megdoherty77@gmail.com</strong> (a login code will be sent to your email)</p>
+    <h3 style="margin-top:18px">Client booking pages</h3>
+    <ul>
+      <li><a href="https://s1er1wmqlb.zite.so">Work with me page</a></li>
+      <li><a href="https://s1er1wmqlb.zite.so/book/discovery-call">Discovery call</a></li>
+      <li><a href="https://s1er1wmqlb.zite.so/book/free-coaching-session">Free coaching session</a></li>
+      <li><a href="https://s1er1wmqlb.zite.so/book/every-other-week">Every other week</a></li>
+      <li><a href="https://s1er1wmqlb.zite.so/book/weekly">Weekly</a></li>
+    </ul>
+    <p style="margin-top:14px">Each client gets their own private page link, emailed to them when they book a paid appointment.</p>
+    <p style="font-size:15px;margin-top:14px">Payments are in test mode, so no real money moves and no real texts are sent.</p>
+  </section>
+  </div>
+  <div class="callout">
+    <h3>The one big difference</h3>
+    <ul>
+      <li>On the ready-made platforms, the monthly payment and the weekly slot are not automatically linked.</li>
+      <li>Clients usually book each session themselves. Reminder texts help.</li>
+      <li>In the custom build, the same slot is booked for them when they sign up.</li>
+    </ul>
+  </div>
+
+
+
+  <details class="big">
+    <summary>Compare all the options side by side</summary>
+    <div class="more">
+      <p>Only open this if you want to see how the options differ. The first three columns are option 1, the last is option 2.</p>
+      <div class="tablewrap" role="region" aria-label="Comparison of Acuity, TidyCal, Paperbell and the custom build" tabindex="0"><table><thead><tr><th scope="col">What you need</th><th scope="col">Acuity</th><th scope="col">TidyCal</th><th scope="col">Paperbell</th><th scope="col" class="cbh">Custom build</th></tr></thead><tbody><tr><th scope="row">Monthly price</th><td><span class="price">$34</span><span class="note">from, per month</span></td><td><span class="price">$12</span><span class="note">per month (Pro plan, needed for texts)</span></td><td><span class="price">$97</span><span class="note">per month, flat plan</span></td><td class="cb"><span class="price">$20</span><span class="note">per month (about), paid by you directly to Zite. The one-time build fee is in option 2</span></td></tr><tr><th scope="row">Booking page with a video link</th><td><span class="st"><i class="dot d-y" aria-hidden="true"></i>Yes</span><span class="note">Zoom, Google Meet or GoToMeeting</span></td><td><span class="st"><i class="dot d-y" aria-hidden="true"></i>Yes</span><span class="note">Zoom or Google Meet</span></td><td><span class="st"><i class="dot d-y" aria-hidden="true"></i>Yes</span><span class="note">Zoom only</span></td><td class="cb"><span class="st"><i class="dot d-y" aria-hidden="true"></i>Yes</span><span class="note">Google Meet link through Google Calendar</span></td></tr><tr><th scope="row">Text reminders</th><td><span class="st"><i class="dot d-p" aria-hidden="true"></i>Partly</span><span class="note">Unlimited texts, but one reminder time per appointment. Clients only get texts if they have opted in. Texts come from an automatically assigned number, not Megan&rsquo;s own</span></td><td><span class="st"><i class="dot d-p" aria-hidden="true"></i>Partly</span><span class="note">2 texts, US and Canada numbers only</span></td><td><span class="st"><i class="dot d-p" aria-hidden="true"></i>Partly</span><span class="note">2 texts: 1 day and 1 hour before</span></td><td class="cb"><span class="st"><i class="dot d-y" aria-hidden="true"></i>Yes</span><span class="note">Texts through Twilio, at the times you set</span></td></tr><tr><th scope="row">A text 5 minutes before</th><td><span class="st"><i class="dot d-n" aria-hidden="true"></i>No</span><span class="note">Shortest setting is 15 minutes</span></td><td><span class="st"><i class="dot d-n" aria-hidden="true"></i>No</span><span class="note">Shortest setting is 15 minutes</span></td><td><span class="st"><i class="dot d-n" aria-hidden="true"></i>No</span><span class="note">Not available</span></td><td class="cb"><span class="st"><i class="dot d-y" aria-hidden="true"></i>Yes</span><span class="note">Any timing you set, including 24 hours and 5 minutes. Tested before launch</span></td></tr><tr><th scope="row">Signed coaching agreement</th><td><span class="st"><i class="dot d-p" aria-hidden="true"></i>Partly</span><span class="note">Required tick-box, not a signature</span></td><td><span class="st"><i class="dot d-p" aria-hidden="true"></i>Partly</span><span class="note">Required tick-box, not a signature</span></td><td><span class="st"><i class="dot d-y" aria-hidden="true"></i>Yes</span><span class="note">Built-in contract signing</span></td><td class="cb"><span class="st"><i class="dot d-y" aria-hidden="true"></i>Yes</span><span class="note">Typed or drawn signature saved with date and time</span></td></tr><tr><th scope="row">Monthly autopay and invoices</th><td><span class="st"><i class="dot d-y" aria-hidden="true"></i>Yes</span><span class="note">Subscriptions on the Standard plan</span></td><td><span class="st"><i class="dot d-y" aria-hidden="true"></i>Yes</span><span class="note">Subscriptions through Stripe</span></td><td><span class="st"><i class="dot d-y" aria-hidden="true"></i>Yes</span><span class="note">Stripe or PayPal subscriptions</span></td><td class="cb"><span class="st"><i class="dot d-y" aria-hidden="true"></i>Yes</span><span class="note">Card subscriptions through Stripe, with receipts and refunds</span></td></tr><tr><th scope="row">Agree, pay and book in one flow</th><td><span class="st"><i class="dot d-p" aria-hidden="true"></i>Partly</span><span class="note">Tick-box agreement and payment at booking</span></td><td><span class="st"><i class="dot d-p" aria-hidden="true"></i>Partly</span><span class="note">Questions and payment at booking</span></td><td><span class="st"><i class="dot d-y" aria-hidden="true"></i>Yes</span><span class="note">Contract and payment sit in the booking flow</span></td><td class="cb"><span class="st"><i class="dot d-y" aria-hidden="true"></i>Yes</span><span class="note">One page: choose, sign and pay</span></td></tr><tr><th scope="row">Same weekly slot booked for them</th><td><span class="st"><i class="dot d-n" aria-hidden="true"></i>No</span><span class="note">Clients book each session themselves</span></td><td><span class="st"><i class="dot d-n" aria-hidden="true"></i>No</span><span class="note">Clients book each session themselves</span></td><td><span class="st"><i class="dot d-n" aria-hidden="true"></i>No</span><span class="note">Clients book each session themselves</span></td><td class="cb"><span class="st"><i class="dot d-y" aria-hidden="true"></i>Yes</span><span class="note">Repeating weekly or every other week slot, booked at sign-up</span></td></tr><tr><th scope="row">Banked sessions (24 hours notice, use within 30 days)</th><td><span class="st"><i class="dot d-c" aria-hidden="true"></i>Check</span><span class="note">Not confirmed; to check with Acuity</span></td><td><span class="st"><i class="dot d-n" aria-hidden="true"></i>No</span><span class="note">Clients can cancel any time; no expiry</span></td><td><span class="st"><i class="dot d-p" aria-hidden="true"></i>Partly</span><span class="note">24h cutoff and an expiry window; no automatic banking</span></td><td class="cb"><span class="st"><i class="dot d-y" aria-hidden="true"></i>Yes</span><span class="note">Built to your exact rule</span></td></tr></tbody></table></div><div class="legend"><span><i class="dot d-y"></i>Yes</span><span><i class="dot d-p"></i>Partly</span><span><i class="dot d-n"></i>No</span><span><i class="dot d-c"></i>Check: not confirmed yet</span></div>
+      <div class="plat"><h3>My pick for option 1: Acuity</h3>
+        <p class="pr">Flexible payments and unlimited texts. The agreement is a tick-box rather than a signature.</p>
+        <ul><li><strong>Choose Paperbell</strong> if a real signed contract in one link matters most. It costs more.</li>
+        <li><strong>Choose TidyCal</strong> if the lowest cost matters most. Texts are limited and the agreement is a tick-box.</li></ul></div>
+      <p style="font-size:14px;color:var(--green)">Prices are monthly in US dollars and can change. I will confirm the current price before you commit.</p>
+    </div>
+  </details>
+
+  <section class="after" aria-labelledby="af">
+    <h2 id="af">What happens after you choose</h2>
+    <ol>
+      <li><strong>Buy</strong>You choose option 1 or option 2 and pay.</li>
+      <li><strong>Log in to the client portal</strong>Complete the business info form and your prep work in the task board.</li>
+      <li><strong>Book your kickoff call</strong>Once your prep work is done, we review your build plan and book your build day or build week.</li>
+      <li><strong>30 days of support</strong>You can ask me anything about the build. I provide tutorial videos on how to manage everything from here on.</li>
+    </ol>
+  </section>
+
+  <details>
+    <summary>What is and is not included</summary>
+    <div class="more">
+      <p><strong>You will need:</strong> a Stripe account in your business name, and a US phone number for texts (texting only works in the US and Canada).</p>
+      <p><strong>Payments:</strong> in option 2, payments are connected and tested through your own Stripe account before any real client pays.</p>
+      <p><strong>Cancelling and failed payments (option 2):</strong> when a client cancels, their next payment stops, this month's paid sessions stay, and later slots are released. If a payment fails, I suggest a short grace period of a few days, with a text and email to the client, before their slots are released. This is tested with Stripe test cards before launch.</p>
+      <p><strong>Care plan (option 2):</strong> $250 a month for fixes, small changes and keeping your connections working. It is optional and starts after your 30 days of support.</p>
+      <p><strong>Not included in either:</strong> website privacy policy and legal wording (<a href="https://jacquimoney.com/contract-club">here is a lawyer who sells these</a>).</p>
+    </div>
+  </details>
+
+</div>
+</main>
+<footer><div class="wrap">Jacqui Money Systems · jacqui@virtualduo.co.za</div></footer>
+<script>
+(function(){var t=[document.getElementById('tab1'),document.getElementById('tab2')],p=[document.getElementById('panel1'),document.getElementById('panel2')];
+function show(i,f){t.forEach(function(b,j){b.setAttribute('aria-selected',j===i);b.tabIndex=j===i?0:-1;p[j].hidden=j!==i});if(f)t[i].focus()}
+t.forEach(function(b,i){b.addEventListener('click',function(){show(i)});b.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){show(1-i,true)}})});
+})();
+</script>
+</body>
+</html>
