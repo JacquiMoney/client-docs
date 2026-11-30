@@ -1,0 +1,129 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Megan Doherty: Build Day Delivery</title>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Raleway:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--g:#023020;--g2:#3a6659;--gold:#bf9d31;--cream:#FBF8F1;--ink:#2b3a33;--soft:#6b7a72}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Raleway',sans-serif;background:var(--cream);color:var(--ink);font-size:16px;line-height:1.7}
+h1,h2,h3{font-family:'Merriweather',serif;color:var(--g);line-height:1.25}
+a{color:var(--g2)}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px}
+.hero{background:radial-gradient(circle at 85% 20%,#0d5a3a 0,var(--g) 55%);color:#fff;padding:84px 0 96px;text-align:center;position:relative}
+.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:var(--gold)}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gold)}
+.hero h1{color:#fff;font-size:54px;margin:18px 0 14px}
+.hero p{max-width:600px;margin:0 auto;font-size:18px;color:#d9e5dd}
+.dates{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:34px}
+.dates div{border:1px solid rgba(191,157,49,.6);border-radius:40px;padding:8px 20px;font-size:13px;color:#fff}
+.dates b{color:var(--gold);font-weight:700;margin-right:6px;text-transform:uppercase;font-size:11px;letter-spacing:1px}
+section{padding:72px 0}
+.alt{background:#fff}
+.label{font-size:12px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+h2{font-size:34px;margin-bottom:14px}
+.lead{font-size:18px;color:var(--soft);max-width:660px;margin-bottom:38px}
+.grid{display:grid;gap:20px}.g3{grid-template-columns:repeat(3,1fr)}.g2{grid-template-columns:repeat(2,1fr)}
+.card{background:#fff;border-radius:18px;padding:28px;box-shadow:0 8px 28px rgba(2,48,32,.08);border-top:4px solid var(--gold)}
+.alt .card{background:var(--cream);box-shadow:none}
+.card h3{font-size:19px;margin-bottom:6px}
+.price{font-family:'Merriweather',serif;font-size:34px;color:var(--g);margin:8px 0 2px}
+.price small{font-size:14px;color:var(--soft);font-family:'Raleway',sans-serif}
+.tagline{font-size:13px;font-weight:700;color:var(--gold);text-transform:uppercase;letter-spacing:1px}
+.card p{font-size:14.5px;color:var(--soft)}
+.sub{font-family:'Merriweather',serif;color:var(--g);font-size:20px;margin:46px 0 18px}
+.journey{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:10px}
+.step{text-align:center;padding:0 14px;position:relative}
+.step:not(:last-child):after{content:"";position:absolute;top:28px;right:-30px;width:60px;border-top:2px dashed var(--gold)}
+.num{width:56px;height:56px;border-radius:50%;background:var(--g);color:var(--gold);font-family:'Merriweather',serif;font-size:22px;display:flex;align-items:center;justify-content:center;margin:0 auto 14px}
+.step h3{font-size:16px;margin-bottom:6px}.step p{font-size:14px;color:var(--soft)}
+.quote{border-left:4px solid var(--gold);background:#fff;padding:20px 26px;border-radius:0 14px 14px 0;font-size:15px;margin-top:34px}
+.btn{display:inline-block;background:var(--gold);color:var(--g);font-weight:700;text-decoration:none;padding:13px 28px;border-radius:40px;font-size:15px}
+.btn.dark{background:var(--g);color:#fff}
+.guide{display:flex;flex-direction:column;justify-content:space-between}
+.guide .btn{margin-top:18px;align-self:flex-start;padding:10px 22px;font-size:14px}
+details{margin-top:30px;background:#fff;border-radius:14px;padding:16px 22px;box-shadow:0 4px 16px rgba(2,48,32,.06)}
+summary{cursor:pointer;font-weight:700;color:var(--g)}
+details ul{columns:2;column-gap:30px;list-style:none;margin-top:12px;font-size:14px}details li{padding:3px 0;break-inside:avoid}
+.support{background:var(--g);color:#fff}
+.support h2,.support h3{color:#fff}.support .lead{color:#cfe0d5}
+.big{display:flex;gap:40px;align-items:center;flex-wrap:wrap}
+.days{font-family:'Merriweather',serif;font-size:96px;color:var(--gold);line-height:1}
+.days small{display:block;font-family:'Raleway',sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:#cfe0d5;margin-top:8px}
+.notice{margin-top:34px;border:2px solid var(--gold);border-radius:18px;padding:26px 30px;background:rgba(255,255,255,.06)}
+.notice h3{font-size:20px;margin-bottom:8px;color:var(--gold)}
+.notice p{color:#eaf2ec;font-size:16px}
+.next .card{border-top-color:var(--g)}
+.soon{background:linear-gradient(135deg,var(--cream),#f1ead6);border:1px dashed var(--gold)}
+footer{background:var(--g);color:#cfe0d5;text-align:center;padding:36px 0;font-size:13px;border-top:6px solid var(--gold)}
+footer b{color:var(--gold)}
+@media(max-width:760px){.g3,.g2,.journey{grid-template-columns:1fr}.hero h1{font-size:38px}.step{margin-bottom:26px}.step:after{display:none}details ul{columns:1}.days{font-size:72px}}
+</style></head><body>
+<div class="hero"><div class="wrap">
+<div class="eyebrow">Jacqui Money · Systems &amp; Automation</div>
+<h1>We did it, Megan!</h1>
+<p>Your booking, payments and reminders for Anchored Coaching are built and live in Acuity Scheduling.</p>
+<div class="dates"><div><b>Build day</b>Wed 25 Nov 2026</div><div><b>Walkthrough</b>Mon 30 Nov 2026</div><div><b>Support until</b>Fri 25 Dec 2026</div></div>
+</div></div>
+
+<section><div class="wrap">
+<div class="label">What's live</div><h2>Your clients can now book, agree and pay.</h2>
+<p class="lead">Here's what you offer, and what it costs your clients.</p>
+<div class="grid g3">
+<div class="card"><div class="tagline">Free · public</div><h3>Discovery call</h3><div class="price">25<small> min</small></div><p>The only public link. This is what goes on your Book a call page.</p></div>
+<div class="card"><div class="tagline">Free · private link</div><h3>Session One</h3><div class="price">50<small> min</small></div><p>Your first real session. You send the link after the Discovery call.</p></div>
+<div class="card"><div class="tagline">Private link</div><h3>Coaching Session</h3><div class="price">$200<small> / 50 min</small></div><p>Clients pay in full when they book.</p></div>
+</div>
+<div class="grid g3" style="margin-top:20px">
+<div class="card"><div class="tagline">Package</div><h3>3-Session Package</h3><div class="price">$570</div><p>One payment. Private link.</p></div>
+<div class="card"><div class="tagline">Monthly plan</div><h3>Every other week</h3><div class="price">$380<small> / month</small></div><p>2 sessions a month. Bills monthly until cancelled.</p></div>
+<div class="card"><div class="tagline">Monthly plan</div><h3>Weekly</h3><div class="price">$720<small> / month</small></div><p>4 sessions a month. Unused sessions carry over.</p></div>
+</div>
+
+<h3 class="sub">What your client sees</h3>
+<div class="journey">
+<div class="step"><div class="num">1</div><h3>Books a time</h3><p>Picks a slot that fits your hours. Your Google Calendar keeps it clash-free.</p></div>
+<div class="step"><div class="num">2</div><h3>Agrees and pays</h3><p>Ticks your Coaching Agreement, then pays through Stripe. An invoice goes out by QuickBooks.</p></div>
+<div class="step"><div class="num">3</div><h3>Gets reminders</h3><p>Emails 24 hours and 1 hour before. One text 15 minutes before, with the Zoom link.</p></div>
+<div class="step"><div class="num">4</div><h3>Meets you on Zoom</h3><p>Fathom records the call, because they agreed when they booked.</p></div>
+</div>
+
+<h3 class="sub">Behind the scenes</h3>
+<div class="grid g2">
+<div class="card"><h3>Your hours</h3><p>Mon, Wed, Fri 9 to 4. Tue, Thu 7 to 4. Weekends closed. Start times every 30 minutes, with a 10 minute buffer each side.</p></div>
+<div class="card"><h3>Booking rules</h3><p>Clients book with at least 12 hours' notice, up to 60 days ahead. They can cancel or reschedule online up to 24 hours before.</p></div>
+<div class="card"><h3>Banked sessions</h3><p>Acuity blocks online cancels inside 24 hours. It can't enforce the 30 day use-by, so you track that by hand. About 5 minutes a week. See SOP 6.</p></div>
+<div class="card"><h3>Your website</h3><p>The embed code and links for your Book a call page are ready for Olivia to add.</p></div>
+</div>
+<div class="quote"><strong>One thing before real clients sign:</strong> have a lawyer check the Coaching Agreement. I placed the wording but didn't write or check it. <a href="https://app.termageddon.com?fp_ref=bakgat">Termageddon</a> is a good place to start.</div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+<div class="label">Your guides</div><h2>Everything is written down.</h2>
+<p class="lead">The how-to guide shows you <em>how</em> to do a task in Acuity. The SOPs tell you <em>why</em> and <em>when</em>. Every task has its own tab.</p>
+<div class="grid g2">
+<div class="card guide"><div><h3>Acuity how-to guide</h3><p>23 tasks, with screenshots.</p></div><a class="btn" href="https://docs.google.com/document/d/1AWf8UdEsUe7_fa-ca7RT7wvMEJiwSjTIJEvQx8UoFS8/edit">Open the guide</a></div>
+<div class="card guide"><div><h3>Your SOPs</h3><p>12 processes for running your booking system.</p></div><a class="btn" href="https://docs.google.com/document/d/1-H_0Vpm63oKLbA2yDAD2X7DMWtLIU6-p-jdrWx6-oE4/edit">Open the SOPs</a></div>
+<div class="card guide"><div><h3>Zoom how-to</h3><p>Your Zoom setup and settings.</p></div><a class="btn" href="https://docs.google.com/document/d/1zqgxQz1Boa-g9Cj-HVLslo6uuu1s1WczTtGJLr1ri6o/edit">Open the Zoom guide</a></div>
+<div class="card guide"><div><h3>Your process map</h3><p>How it all fits together, in Puzzle.</p></div><a class="btn" href="https://app.puzzleapp.io/share/14591/anchored-coaching">See the map</a></div>
+</div>
+<details><summary>Jump to a task in the how-to guide</summary><ul><li><a href="https://docs.google.com/document/d/1AWf8UdEsUe7_fa-ca7RT7wvMEJiwSjTIJEvQx8UoFS8/edit?tab=t.748as4q38tnp">Start here</a></li><li><a href="https://docs.google.com/document/d/1AWf8UdEsUe7_fa-ca7RT7wvMEJiwSjTIJEvQx8UoFS8/edit?tab=t.n406f2dm3pbt">1. Book an appointment for a client</a></li><li><a href="https://docs.google.com/document/d/1AWf8UdEsUe7_fa-ca7RT7wvMEJiwSjTIJEvQx8UoFS8/edit?tab=t.y3fz35rgxjlr">2. Find and open an appointment</a></li><li><a href="https://docs.google.com/document/d/1AWf8UdEsUe7_fa-ca7RT7wvMEJiwSjTIJEvQx8UoFS8/edit?tab=t.7r2h0jhjr2h2">3. Reschedule an appointment</a></li><li><a href="https://docs.google.com/document/d/1AWf8UdEsUe7_fa-ca7RT7wvMEJiwSjTIJEvQx8UoFS8/edit?tab=t.crwon0zdyqvp">4. Cancel an appointment or mark a no-show</a></li><li><a href="https://docs.google.com/document/d/1AWf8UdEsUe7_fa-ca7RT7wvMEJiwSjTIJEvQx8UoFS8/edit?tab=t.475gaqoas2qw">5. Find a client and their history</a></li><li><a href="https://docs.google.com/document/d/1AWf8UdEsUe7_fa-ca7RT7wvMEJiwSjTIJEvQx8UoFS8/edit?tab=t.2si1smgybkuz">6. Change your regular hours</a></li><li><a href="https://docs.google.com/document/d/1AWf8UdEsUe7_fa-ca7RT7wvMEJiwSjTIJEvQx8UoFS8/edit?tab=t.5kj7ov5qy859">7. Change your hours for one day</a></li><li><a href="https://docs.google.com/document/d/1AWf8UdEsUe7_fa-ca7RT7wvMEJiwSjTIJEvQx8UoFS8/edit?tab=t.ooc6kou7plux">8. Block off time</a></li><li><a href="https://docs.google.com/document/d/1AWf8UdEsUe7_fa-ca7RT7wvMEJiwSjTIJEvQx8UoFS8/edit?tab=t.m31wieuh11if">9. Change your booking rules</a></li><li><a href="https://docs.google.com/document/d/1AWf8UdEsUe7_fa-ca7RT7wvMEJiwSjTIJEvQx8UoFS8/edit?tab=t.omz4tmoazera">10. Edit a session: price, length, description</a></li><li><a href="https://docs.google.com/document/d/1AWf8UdEsUe7_fa-ca7RT7wvMEJiwSjTIJEvQx8UoFS8/edit?tab=t.scbkzl5ihr8g">11. Edit a package or plan</a></li><li><a href="https://docs.google.com/document/d/1AWf8UdEsUe7_fa-ca7RT7wvMEJiwSjTIJEvQx8UoFS8/edit?tab=t.mwv3omcl6cak">12. See orders and subscribers</a></li><li><a href="https://docs.google.com/document/d/1AWf8UdEsUe7_fa-ca7RT7wvMEJiwSjTIJEvQx8UoFS8/edit?tab=t.1edx7kuhwn5v">13. Edit your emails and reminders</a></li><li><a href="https://docs.google.com/document/d/1AWf8UdEsUe7_fa-ca7RT7wvMEJiwSjTIJEvQx8UoFS8/edit?tab=t.seq7ccyw63st">14. Edit your agreements and forms</a></li><li><a href="https://docs.google.com/document/d/1AWf8UdEsUe7_fa-ca7RT7wvMEJiwSjTIJEvQx8UoFS8/edit?tab=t.egaeonnaak53">15. Get your booking links and website code</a></li><li><a href="https://docs.google.com/document/d/1AWf8UdEsUe7_fa-ca7RT7wvMEJiwSjTIJEvQx8UoFS8/edit?tab=t.cc4pwvpf2mx8">16. See your reports</a></li><li><a href="https://docs.google.com/document/d/1AWf8UdEsUe7_fa-ca7RT7wvMEJiwSjTIJEvQx8UoFS8/edit?tab=t.gkjz9t109gr0">17. Check your connections</a></li><li><a href="https://docs.google.com/document/d/1AWf8UdEsUe7_fa-ca7RT7wvMEJiwSjTIJEvQx8UoFS8/edit?tab=t.u31pa0lspcqy">18. Change your branding</a></li><li><a href="https://docs.google.com/document/d/1AWf8UdEsUe7_fa-ca7RT7wvMEJiwSjTIJEvQx8UoFS8/edit?tab=t.783iu4w1svxs">19. Global scheduling limits, including Look Busy</a></li><li><a href="https://docs.google.com/document/d/1AWf8UdEsUe7_fa-ca7RT7wvMEJiwSjTIJEvQx8UoFS8/edit?tab=t.gpnmqcdcookl">20. Edit your text reminder</a></li><li><a href="https://docs.google.com/document/d/1AWf8UdEsUe7_fa-ca7RT7wvMEJiwSjTIJEvQx8UoFS8/edit?tab=t.9ms9vlwnfwhv">21. Payments and Stripe</a></li><li><a href="https://docs.google.com/document/d/1AWf8UdEsUe7_fa-ca7RT7wvMEJiwSjTIJEvQx8UoFS8/edit?tab=t.rcwrw3eajv4v">22. Invoices</a></li><li><a href="https://docs.google.com/document/d/1AWf8UdEsUe7_fa-ca7RT7wvMEJiwSjTIJEvQx8UoFS8/edit?tab=t.6x8ibxzg8aul">23. Booking Assistant (Beta)</a></li></ul></details>
+<details><summary>Jump to an SOP</summary><ul><li><a href="https://docs.google.com/document/d/1-H_0Vpm63oKLbA2yDAD2X7DMWtLIU6-p-jdrWx6-oE4/edit?tab=t.0">How to run your booking system</a></li><li><a href="https://docs.google.com/document/d/1-H_0Vpm63oKLbA2yDAD2X7DMWtLIU6-p-jdrWx6-oE4/edit?tab=t.eys4r8f4my21">SOP 1. Discovery calls</a></li><li><a href="https://docs.google.com/document/d/1-H_0Vpm63oKLbA2yDAD2X7DMWtLIU6-p-jdrWx6-oE4/edit?tab=t.6liwaoicqes0">SOP 2. Session One</a></li><li><a href="https://docs.google.com/document/d/1-H_0Vpm63oKLbA2yDAD2X7DMWtLIU6-p-jdrWx6-oE4/edit?tab=t.ym6smh76ks6k">SOP 3. Paid options and new clients</a></li><li><a href="https://docs.google.com/document/d/1-H_0Vpm63oKLbA2yDAD2X7DMWtLIU6-p-jdrWx6-oE4/edit?tab=t.ih948wyr97v7">SOP 4. Running a session</a></li><li><a href="https://docs.google.com/document/d/1-H_0Vpm63oKLbA2yDAD2X7DMWtLIU6-p-jdrWx6-oE4/edit?tab=t.rvrm8rb8sgha">SOP 5. Cancellations and reschedules</a></li><li><a href="https://docs.google.com/document/d/1-H_0Vpm63oKLbA2yDAD2X7DMWtLIU6-p-jdrWx6-oE4/edit?tab=t.qq6q5o8ut1sb">SOP 6. Banked sessions</a></li><li><a href="https://docs.google.com/document/d/1-H_0Vpm63oKLbA2yDAD2X7DMWtLIU6-p-jdrWx6-oE4/edit?tab=t.tp9388lhkf8b">SOP 7. Ongoing plans</a></li><li><a href="https://docs.google.com/document/d/1-H_0Vpm63oKLbA2yDAD2X7DMWtLIU6-p-jdrWx6-oE4/edit?tab=t.er9fade5ofyp">SOP 8. Refunds</a></li><li><a href="https://docs.google.com/document/d/1-H_0Vpm63oKLbA2yDAD2X7DMWtLIU6-p-jdrWx6-oE4/edit?tab=t.qv6jsw8jsajr">SOP 9. Hours and time off</a></li><li><a href="https://docs.google.com/document/d/1-H_0Vpm63oKLbA2yDAD2X7DMWtLIU6-p-jdrWx6-oE4/edit?tab=t.u5p02twfiai">SOP 10. Changing prices, sessions and wording</a></li><li><a href="https://docs.google.com/document/d/1-H_0Vpm63oKLbA2yDAD2X7DMWtLIU6-p-jdrWx6-oE4/edit?tab=t.4uimpk2keaud">SOP 11. Weekly and monthly admin</a></li><li><a href="https://docs.google.com/document/d/1-H_0Vpm63oKLbA2yDAD2X7DMWtLIU6-p-jdrWx6-oE4/edit?tab=t.jikphigeztwh">SOP 12. When something goes wrong</a></li></ul></details>
+</div></section>
+
+<section class="support"><div class="wrap">
+<div class="label">Support</div><h2>30 days of support, starting from build day.</h2>
+<div class="big"><div class="days">30<small>days</small></div>
+<p class="lead" style="margin:0;flex:1;min-width:260px">Wed 25 Nov to Fri 25 Dec 2026. Ask me anything about your booking system. I'll reply with a short video or a quick fix.</p></div>
+<div class="notice"><h3>No more project chat on WhatsApp</h3>
+<p>From now on, the only way to get support is to submit a support ticket. WhatsApp messages won't be answered for this project. A ticket keeps everything in one place, so nothing gets lost.</p>
+<p style="margin-top:18px"><a class="btn" href="https://jacquimoney.com/support">Submit a support ticket</a></p></div>
+</div></section>
+
+<section class="next"><div class="wrap">
+<div class="label">What's next</div><h2>Where we go from here.</h2>
+<div class="grid g2" style="margin-top:30px">
+<div class="card"><div class="tagline">Near the end of your 30 days</div><h3>Progress, Opportunities &amp; Next Steps call</h3><p>We'll talk about how things are going and what to do next. I'll also ask for a short testimonial.</p><p style="margin-top:18px"><a class="btn dark" href="https://tidycal.com/jacquimoney/walk-through-3qde02w">Book your call</a></p></div>
+<div class="card soon"><div class="tagline">When you're ready</div><h3>A custom client management system</h3><p>Once you have more clients, you may want your bookings, client info and follow-ups in one place built just for you. There's no rush. We only talk about it when you're ready for it.</p></div>
+</div></div></section>
+
+<footer><div>Prepared by <b>Jacqui Money</b> · jacqui@virtualduo.co.za</div><div style="margin-top:6px">Built 25 Nov 2026 · Delivered 30 Nov 2026</div></footer>
+</body></html>
